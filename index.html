@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlpFamilyHouse — Котедж у Славську | Карпати</title>
+  <meta name="description" content="AlpFamilyHouse — 2 затишні котеджі з панорамою на Карпатські гори у Славську. Чан, природа, pets friendly. Місце щасливих людей." />
+  <meta name="keywords" content="котедж Славсько, чан Карпати, будиночок в горах, відпочинок Карпати, AlpFamilyHouse, Slavsko cottage, оренда котеджу Карпати" />
+  <meta property="og:title" content="AlpFamilyHouse — Котедж у Славську" />
+  <meta property="og:description" content="2 котеджі з панорамою на Карпатські гори. Чан, природа, pets friendly. Місце щасливих людей." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nzbsky.github.io/alpfamilyhouse/" />
+  <meta property="og:image" content="https://nzbsky.github.io/alpfamilyhouse/images/og-image.jpg" />
+
+  <!-- Flatpickr -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-alp">Alp</span><span class="logo-family">Family</span><span class="logo-house">House</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">Про нас</a></li>
+        <li><a href="#cottages">Котеджі</a></li>
+        <li><a href="#chan">Чан</a></li>
+        <li><a href="#rules">Правила</a></li>
+        <li><a href="#booking" class="nav-cta">Забронювати</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-image-placeholder">
+        <!-- Background image set via CSS -->
+      </div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">📍 Славсько, Карпати</div>
+      <h1 class="hero-title">
+        <span>Котедж</span>
+        <span class="separator">·</span>
+        <span>Будиночок</span>
+        <span class="separator">·</span>
+        <span>Чан</span>
+      </h1>
+      <p class="hero-subtitle">Місце щасливих людей</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Забронювати</a>
+        <a href="#about" class="btn btn-ghost">Дізнатись більше</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label">Про нас</span>
+          <h2 class="section-title">Де гори зустрічаються з комфортом</h2>
+          <p>AlpFamilyHouse — це два затишні котеджі з панорамним видом на Карпатські гори в серці Славська. Ми створили місце, де можна по-справжньому відпочити — від суєти, від міста, від метушні.</p>
+          <p>Pets friendly 🐾 — ваші улюбленці також відчують себе як вдома.</p>
+          <div class="about-features">
+            <div class="feature">
+              <div class="feature-icon">🏔</div>
+              <div>
+                <strong>Панорама гір</strong>
+                <span>Вид прямо з вікна</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🌿</div>
+              <div>
+                <strong>Природа навколо</strong>
+                <span>Чисте повітря, тиша, ліс</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🐾</div>
+              <div>
+                <strong>Pets Friendly</strong>
+                <span>Маленькі песики вітаються</span>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">♨️</div>
+              <div>
+                <strong>Чан</strong>
+                <span>Купіль з гарячою водою</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-gallery">
+          <div class="gallery-grid">
+            <div class="gallery-item gallery-large" style="background-image: url('images/about-1.jpg')">
+              <div class="gallery-placeholder">
+                <span>🏔</span>
+                <p>Вид на Карпати</p>
+              </div>
+            </div>
+            <div class="gallery-item" style="background-image: url('images/about-2.jpg')">
+              <div class="gallery-placeholder">
+                <span>🏡</span>
+                <p>Котедж 1</p>
+              </div>
+            </div>
+            <div class="gallery-item" style="background-image: url('images/about-3.jpg')">
+              <div class="gallery-placeholder">
+                <span>🌲</span>
+                <p>Природа</p>
+              </div>
+            </div>
+            <div class="gallery-item" style="background-image: url('images/about-4.jpg')">
+              <div class="gallery-placeholder">
+                <span>♨️</span>
+                <p>Чан</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COTTAGES -->
+  <section class="cottages" id="cottages">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Оселі</span>
+        <h2 class="section-title">Наші котеджі</h2>
+        <p class="section-desc">Кожен котедж — це повна приватність, свій простір і вид на гори</p>
+      </div>
+      <div class="cottages-grid">
+
+        <!-- Cottage 1 -->
+        <div class="cottage-card">
+          <div class="cottage-image" style="background-image: url('images/cottage1.jpg')">
+            <div class="cottage-image-placeholder">
+              <span>🏡</span>
+            </div>
+            <div class="cottage-badge">Cottage 1</div>
+          </div>
+          <div class="cottage-body">
+            <div class="cottage-price">
+              <span class="price-main">4 500 ₴</span>
+              <span class="price-per">/ доба</span>
+            </div>
+            <p class="cottage-guests">до 2 осіб <span>+ 500 ₴ за кожну наступну</span></p>
+            <ul class="cottage-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Вміщає до 4 гостей (2+2)
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Панорамний вид на гори
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Заїзд з 14:00, виїзд до 11:00
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Мінімум 2 доби
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Діти до 6 років — безкоштовно
+              </li>
+            </ul>
+            <a href="#booking" class="btn btn-primary btn-full" data-cottage="1">Забронювати</a>
+          </div>
+        </div>
+
+        <!-- Cottage 2 -->
+        <div class="cottage-card">
+          <div class="cottage-image" style="background-image: url('images/cottage2.jpg')">
+            <div class="cottage-image-placeholder">
+              <span>🏡</span>
+            </div>
+            <div class="cottage-badge">Cottage 2</div>
+          </div>
+          <div class="cottage-body">
+            <div class="cottage-price">
+              <span class="price-main">5 000 ₴</span>
+              <span class="price-per">/ доба</span>
+            </div>
+            <p class="cottage-guests">до 2 осіб <span>+ 500 ₴ за кожну наступну</span></p>
+            <ul class="cottage-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Вміщає до 4 гостей (2+2)
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Панорамний вид на гори
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Заїзд з 14:00, виїзд до 11:00
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Мінімум 2 доби
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Діти до 6 років — безкоштовно
+              </li>
+            </ul>
+            <a href="#booking" class="btn btn-primary btn-full" data-cottage="2">Забронювати</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAN (HOT TUB) -->
+  <section class="chan" id="chan">
+    <div class="chan-bg">
+      <div class="chan-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="chan-content">
+        <span class="section-label light">Розваги</span>
+        <h2 class="section-title light">Чан ♨️</h2>
+        <p class="chan-desc">Найкращий спосіб завершити день у горах — гаряча вода під зоряним небом Карпат</p>
+        <div class="chan-grid">
+          <div class="chan-card">
+            <div class="chan-icon">👥</div>
+            <div class="chan-info">
+              <strong>До 8 осіб</strong>
+              <span>Компанія або родина</span>
+            </div>
+          </div>
+          <div class="chan-card">
+            <div class="chan-icon">⏱</div>
+            <div class="chan-info">
+              <strong>2 500 ₴ / 2 год</strong>
+              <span>Кожна наступна година — +1 000 ₴</span>
+            </div>
+          </div>
+          <div class="chan-card">
+            <div class="chan-icon">🔥</div>
+            <div class="chan-info">
+              <strong>Підготовка 3–4 год</strong>
+              <span>Бронюйте заздалегідь</span>
+            </div>
+          </div>
+        </div>
+        <a href="#booking" class="btn btn-light">Забронювати чан</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RULES -->
+  <section class="rules" id="rules">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Важливо</span>
+        <h2 class="section-title">Правила перебування</h2>
+      </div>
+      <div class="rules-grid">
+        <div class="rules-column">
+          <h3 class="rules-subtitle">Загальні правила</h3>
+          <ul class="rules-list">
+            <li>
+              <span class="rule-icon">🚭</span>
+              <div>
+                <strong>Не курити в приміщенні</strong>
+                <span>Куріння дозволене лише на відкритому повітрі</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">🤫</span>
+              <div>
+                <strong>Тиша після 23:00</strong>
+                <span>Поважайте спокій сусідів та природи</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">🌿</span>
+              <div>
+                <strong>Бережіть природу</strong>
+                <span>Сортуйте сміття, не залишайте слідів</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">🐕</span>
+              <div>
+                <strong>Песики до 5 кг</strong>
+                <span>Доплата 500 ₴ за весь період перебування</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="rules-column">
+          <h3 class="rules-subtitle">Бронювання та оплата</h3>
+          <ul class="rules-list">
+            <li>
+              <span class="rule-icon">💳</span>
+              <div>
+                <strong>Передоплата 50%</strong>
+                <span>Підтверджує ваше бронювання</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">📅</span>
+              <div>
+                <strong>Мінімум 2 доби</strong>
+                <span>Заїзд з 14:00, виїзд до 11:00</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">↩️</span>
+              <div>
+                <strong>Скасування за 14+ днів</strong>
+                <span>Повернення 95% передоплати</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">⚠️</span>
+              <div>
+                <strong>Скасування за 7–14 днів</strong>
+                <span>Повернення 50% передоплати</span>
+              </div>
+            </li>
+            <li>
+              <span class="rule-icon">❌</span>
+              <div>
+                <strong>Скасування менше 7 днів</strong>
+                <span>Передоплата не повертається</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking" id="booking">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Бронювання</span>
+        <h2 class="section-title">Забронювати котедж</h2>
+        <p class="section-desc">Заповніть форму — ми зв'яжемось з вами протягом кількох годин</p>
+      </div>
+
+      <div class="booking-wrapper">
+        <!-- Calendar Legend -->
+        <div class="calendar-legend">
+          <div class="legend-item">
+            <span class="legend-dot available"></span> Вільно
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot booked"></span> Зайнято
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Ваше ім'я *</label>
+              <input type="text" id="name" name="name" placeholder="Марія Іваненко" required />
+            </div>
+            <div class="form-group">
+              <label for="contact">Телефон або Instagram *</label>
+              <input type="text" id="contact" name="contact" placeholder="+380 / @yourinstagram" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cottage">Котедж *</label>
+              <select id="cottage" name="cottage" required>
+                <option value="" disabled selected>Оберіть котедж</option>
+                <option value="Cottage 1 — 4500 ₴/доба">Cottage 1 — 4 500 ₴/доба</option>
+                <option value="Cottage 2 — 5000 ₴/доба">Cottage 2 — 5 000 ₴/доба</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="guests">Кількість гостей *</label>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected>Оберіть</option>
+                <option value="1">1 особа</option>
+                <option value="2">2 особи (базова ціна)</option>
+                <option value="3">3 особи (+500 ₴)</option>
+                <option value="4">4 особи (+1000 ₴)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="checkin">Дата заїзду *</label>
+              <input type="text" id="checkin" name="checkin" placeholder="Оберіть дату" readonly required />
+            </div>
+            <div class="form-group">
+              <label for="checkout">Дата виїзду *</label>
+              <input type="text" id="checkout" name="checkout" placeholder="Оберіть дату" readonly required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Потрібен чан? ♨️</label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="chan" value="Так, потрібен чан" />
+                  <span>Так</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="chan" value="Ні" checked />
+                  <span>Ні</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Буде песик? 🐾</label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="pet" value="Так, буде песик до 5 кг (+500 ₴)" />
+                  <span>Так (до 5 кг)</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="pet" value="Ні" checked />
+                  <span>Ні</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Коментар</label>
+            <textarea id="comment" name="comment" placeholder="Будь-які побажання, запитання…" rows="3"></textarea>
+          </div>
+
+          <div class="form-summary" id="formSummary" style="display:none;">
+            <div class="summary-title">Ваше замовлення</div>
+            <div id="summaryContent"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full btn-large">
+            Надіслати заявку
+          </button>
+
+          <p class="form-note">
+            Після заявки ми зв'яжемось з вами в Instagram або за телефоном для підтвердження та передоплати 50%.
+          </p>
+        </form>
+
+        <!-- Success message -->
+        <div class="booking-success" id="bookingSuccess" style="display:none;">
+          <div class="success-icon">💌</div>
+          <h3>Дякуємо за заявку!</h3>
+          <p>Ми зв'яжемось з вами найближчим часом для підтвердження бронювання.</p>
+          <a href="https://www.instagram.com/alpfamilyhouse/" target="_blank" class="btn btn-primary">
+            Написати в Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNER -->
+  <section class="partner">
+    <div class="container">
+      <div class="partner-content">
+        <span class="section-label">Партнер</span>
+        <h3>Їжа з доставкою</h3>
+        <p>Колиба <strong>«Забава»</strong> — смачна домашня їжа з доставкою прямо до вашого котеджу</p>
+        <span class="partner-hours">🕐 9:00 — 23:00</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER / CONTACTS -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-alp">Alp</span><span class="logo-family">Family</span><span class="logo-house">House</span>
+          </div>
+          <p>Місце щасливих людей.<br/>📍 Славсько, Карпати</p>
+          <a href="https://www.instagram.com/alpfamilyhouse/" target="_blank" class="btn btn-instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            @alpfamilyhouse
+          </a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Навігація</h4>
+          <ul>
+            <li><a href="#about">Про нас</a></li>
+            <li><a href="#cottages">Котеджі</a></li>
+            <li><a href="#chan">Чан</a></li>
+            <li><a href="#rules">Правила</a></li>
+            <li><a href="#booking">Бронювання</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contacts">
+          <h4>Контакти</h4>
+          <p>
+            <a href="https://www.instagram.com/alpfamilyhouse/" target="_blank">Instagram: @alpfamilyhouse</a>
+          </p>
+          <p>📍 Славсько, Львівська область</p>
+          <div class="footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10527.123456789!2d23.449!3d49.024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473935f3db95f2fb%3A0x48ae42e37b3c7a47!2z0KHQu9Cw0LLRgdGM0LrQvg!5e0!3m2!1suk!2sua!4v1234567890"
+              width="100%"
+              height="180"
+              style="border:0; border-radius: 12px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Славсько на карті">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 AlpFamilyHouse. Усі права захищено.</p>
+        <a href="https://www.instagram.com/alpfamilyhouse/" target="_blank" class="btn btn-instagram-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          Написати в Direct
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Flatpickr JS -->
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/uk.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
